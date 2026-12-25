@@ -1,0 +1,71 @@
+# CursorBall 默认配置。保存有效改动后自动重新加载。
+
+[theme]
+# 拖尾与光标的柔光强度，范围 0.0–1.0；值越大，光晕越明显。
+glow_strength = 0.18
+
+[cursor]
+# 极简光点直径，范围 12–56 像素。
+size = 44.0
+# 光点主体颜色，使用 #RRGGBBAA 格式（最后两位是不透明度，00 为透明，FF 为不透明）。
+fill_color = "#DCE4F0F0"
+# 光点边缘颜色，使用 #RRGGBBAA 格式（最后两位是不透明度，00 为透明，FF 为不透明）。
+rim_color = "#7EC8FFCC"
+# 光点阴影颜色，使用 #RRGGBBAA 格式（最后两位是不透明度，00 为透明，FF 为不透明）。
+shadow_color = "#18243D61"
+
+[trail]
+# 流体拖尾宽度，范围 3–50 像素。
+width = 32.0
+# 拖尾节点衰减时间，范围 60–600 毫秒；增大后尾迹更长。
+duration_ms = 175.0
+# 拖尾采样节点数，范围 12–128；增大可让高速轨迹更细密，但会增加绘制开销。
+max_nodes = 128
+# 拖尾颜色模式；第一个可选项为 rainbow（虹彩渐变），之后可选 random（每次开始变形抽取一种颜色并保持到本次结束）或 fixed（使用下方颜色）。
+color_mode = "random"
+# 使用 #RRGGBBAA。RGB 仅用于 fixed，末两位 AA 为所有拖尾配色模式共用的不透明度。
+fixed_color = "#7EC8FF6B"
+
+[motion]
+# 进入变形的速度阈值；降低后，较慢移动时也会开始变形。变形开始后，退出阈值约为此值的 65%，可减少低速边界处反复收放造成的顿挫。
+morph_start_speed = 80.0
+# 达到完整变形的速度阈值；与开始阈值拉开距离可让速度到形态的变化更渐进。
+morph_full_speed = 950.0
+# 进入变形的过渡时间，范围 15–300 毫秒；调大更柔和，但响应会更慢。
+morph_in_ms = 120.0
+# 结束变形、恢复光点的过渡时间，范围 30–500 毫秒；调大可让收尾更柔和、更慢，拖尾淡出也会更平缓。
+morph_out_ms = 50.0
+# 启用基于移动速度的物理拖影；快速运动时拖影更明显，也会改变变形响应。
+physics_motion_blur = false
+
+[effects]
+# 按移动速度改变拖尾亮度与颜色强调。
+speed_colors = true
+# 启用快速划动时的斩击高光。
+slash_effect = true
+# 启用运动时产生的火花粒子。
+spark_particles = true
+# 启用按下鼠标键时的缩放与点击波纹反馈。
+click_pulse = true
+
+[behavior]
+# 检测到独占全屏应用时暂停效果。
+pause_in_fullscreen = true
+# 快速摇动鼠标时放大指针以便定位。
+shake_to_locate = false
+# 请求屏幕捕获时隐藏叠层。
+exclude_from_capture = false
+# 隐藏系统托盘图标。
+hide_tray_icon = false
+# 鼠标静止多久后隐藏效果，单位秒；0 表示关闭，范围 0–300。
+auto_hide_delay_sec = 2.0
+# 不显示效果的进程名列表，例如 ["game.exe"]；不区分大小写。
+disabled_processes = []
+
+[hotkeys]
+# 是否启用全局快捷键。
+enabled = true
+# 暂停或恢复效果的快捷键。
+toggle = "Ctrl+Alt+M"
+# 打开此配置文件的快捷键。
+settings = "Ctrl+Alt+S"

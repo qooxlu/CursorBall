@@ -1,0 +1,7 @@
+#include "common.hlsl"
+#include "vertex.hlsl"
+#include "sdf.hlsl"
+#include "cursor.hlsl"
+#include "morph.hlsl"
+#include "slash.hlsl"
+#include "pixel.hlsl"
